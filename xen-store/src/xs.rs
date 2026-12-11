@@ -22,7 +22,7 @@ use std::{
     thread::JoinHandle,
 };
 
-use nix::libc::iovec;
+use libc::iovec;
 use vmm_sys_util::eventfd::{EventFd, EFD_SEMAPHORE};
 use xen_bindings::bindings::xs_watch_type;
 
